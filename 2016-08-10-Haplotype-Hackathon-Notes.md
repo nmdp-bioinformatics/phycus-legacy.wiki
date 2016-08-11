@@ -1,5 +1,13 @@
 2016-08-10
 
+Goals
+1. Establish the technical platform for assigning population-cohort-IDs and frequency-set-IDs following the pattern of gl-service, MAC service and feature-service. To standardize the input and output file formats as well as required/optional parameters/variables. 
+2. To develop a strategy for standardizing/comparing methods (building on previous work). 
+Establish methods for evaluating the “quality” of frequency sets, and computation methods for improving frequency sets. 
+3. Identify populations where additional high-resolution typing is needed, set priorities and target cohort sizes algorithmically. 
+Attendees:
+Pradeep Bashyal, Hans-Peter Eberhard, Loren Gragert, Michael Halagan, Jan Hofmann, Steven Mack, Martin Maiers, Jurgen Sauter, Joel Schneider. 
+
 http://allelefrequencies.net/datasets.asp#tag_4
 
 EMDIS: DONOR_CB/CBU_FULL + HML
