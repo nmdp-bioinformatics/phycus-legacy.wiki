@@ -1,4 +1,4 @@
-# background
+# Background
 In order to provide validation of inputs and validation of "resolution" of inputs, we want PHYCuS to be able to reference a general nomenclature validation service.
 
 # Requirements
@@ -15,10 +15,11 @@ Here is a list of functional requirements for such a service:
 
 * ability to validate with version (e.g. 3.33.0) or “current” version (result may change over time)
 
-* after establishing the validity, the service should have the ability to validate that any HLA input string is at the stated resolution
+* after establishing the validity, the service should have the ability to validate that any HLA input string is at the stated **resolution**
     * 1,2,3,4-field
     * G, g-NMDP, g-DKMS
     * P (only with version)
+    * Serology
 
 g-NMDP is nucleotide sequence based: a 2-field version of the corresponding G-group.
 
