@@ -5,15 +5,15 @@ In order to provide validation of inputs and validation of "resolution" of input
 Here is a list of functional requirements for such a service:
 
 * ability to validate any HLA input string and determine if its is “valid"
-    * WHO nomenclature (HLA-A&ast;01:01:01:01)
-    * With version (e.g. 3.33.0) or “current” version (result may change over time)
+    * accept WHO nomenclature (HLA-A&ast;01:01:01:01)
     * accept shortening of names (HLA-A&ast;01:01:01 or HLA-A&ast;01:01)
     * accept shortening of loci (A&ast;01:01:01:01)
     * accept MAC designations (HLA-A&ast;01:AB)
     * accept GL strings (HLA-A&ast;01:01:01:01/HLA-A&ast;01:01:01:02+HLA-A&ast;03:01:01:01)
     * accept G and P codes
     * accept WMDA codes (XXXX, NNNN, POS, NEG)
-  
+
+* ability to validate with version (e.g. 3.33.0) or “current” version (result may change over time)
 
 * after establishing the validity, the service should have the ability to validate that any HLA input string is at the stated resolution
     * 1,2,3,4-field
