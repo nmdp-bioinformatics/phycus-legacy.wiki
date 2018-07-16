@@ -20,9 +20,12 @@ Here is a list of functional requirements for such a service:
     * G, g-NMDP, g-DKMS
     * P (only with version)
 
-g-NMDP is nucleotide sequence based: a 2-field version of the corresponding G-group
-g-DKMS is amino acid sequence based: a P-group with nulls put back in
+g-NMDP is nucleotide sequence based: a 2-field version of the corresponding G-group.
+
+g-DKMS is amino acid sequence based: a P-group with nulls put back in.
+
 In most cases these are the same.
+
 HLA-C*02:10 is an example where the encoding is different.
 NMDP uses g-NMDP for frequency analysis but then converts to g-DKMS for the purpose of matching (C&ast;02:10 is ARD match to C&ast;02:02)
 
