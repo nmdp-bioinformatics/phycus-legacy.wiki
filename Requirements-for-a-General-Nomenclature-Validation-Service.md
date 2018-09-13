@@ -53,3 +53,4 @@ NMDP uses g-NMDP for frequency analysis but then converts to g-DKMS for the purp
 
 # Discussion
 This could possibly be built quickly my making a swagger-ized version of pyARD (which calls MAC)
+HPE: looks good to me. I am not aware of any HLAcore features that are not present here.
