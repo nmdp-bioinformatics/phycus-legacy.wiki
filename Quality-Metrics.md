@@ -1,5 +1,9 @@
 # Quality metrics for haplotype frequency data
 
+These are mean to characterize data so that thresholds can be consistently applied such as: only considering data with a RES_TRS_COUNT > x or only SAM_SIZE > y.
+
+Many of these depend on having the genotypes, or some aspect of the genotypes, available.
+
 QUAL_TYPE | GENOTYPE BASED |VALUE | DESCRIPTION
 ----------|----------------|------|-------------
 DIV_ALPHA | | real, < 0 | Exponent of Power Law fit to HTF distribution (This is called alpha in Slater et al. Power Laws for Heavy- Tailed Distributions)
