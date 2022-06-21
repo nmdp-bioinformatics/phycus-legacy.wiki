@@ -1,1 +1,6 @@
-There's a docx Document containing the specs
+
+## File format
+### HPF format
+TODO
+### Metadata
+TODO
