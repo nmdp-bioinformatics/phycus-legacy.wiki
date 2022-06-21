@@ -35,4 +35,31 @@ Example:
 
 ### Metadata
 
-TODO
+## Genotype
+
+Metadata for the genotyping
+
+GT_M_TYPE | GT_M_VALUE | DESCRIPTION
+---|---|---
+TYPING_METHOD | SSO, SSP, Serology, SangerSequencing, NGS, Free Text | The Typing Method used
+TYPING_REF | String | A reference to the typing method
+TYPING_DATE | Date | Date of typing
+TYPING_IPD_IMGT_HLA_DATABASE_VERSION | String | Version of IPD-IMGT-HLA database used 
+MIRING_REF | Reference | A reference to a MIRING compliant set of details to the typing of the sample
+
+## HF Estimation Method
+
+Metadata method used to estimate haplotype frequencies
+
+METH_TYPE | VALUE | DESCRIPTION
+---|---|---
+EM_ALGORITHM| String | The EM method used
+EM_VERSION| String | Version of EM method
+EM_ALGORITHM_REF| Reference | A reference to the EM algorithm used
+MAC_METHOD | 
+ARS_METHOD |
+HWE_METHOD |
+LD_METHD |
+EM_PARAMETERS |
+ARS_PARAMETERS | 
+HWE_PARAMETERS |
